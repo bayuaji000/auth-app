@@ -11,12 +11,18 @@ A secure and modern authentication system built with Express.js and MySQL, featu
 ![Vite](https://img.shields.io/badge/Vite-5.x-646CFF?logo=vite)
 
 ## Screenshot
-<img width="1852" height="878" alt="desktop-register" src="https://github.com/user-attachments/assets/def4d116-efbb-4b4e-adc6-b20933161e48" />
-<img width="1870" height="895" alt="desktop-login" src="https://github.com/user-attachments/assets/7450be8a-3984-4a8c-b148-9afa45cb0006" />
-<img width="1749" height="877" alt="desktop-dashboard" src="https://github.com/user-attachments/assets/38ceaddf-a330-4195-bfd3-83fce8148bfc" />
-<img width="539" height="905" alt="mobile-regster" src="https://github.com/user-attachments/assets/c52bc11b-5a9e-4ca3-a744-75138a69fa31" />
-<img width="543" height="894" alt="mobile-login" src="https://github.com/user-attachments/assets/76c10185-1f14-43e3-a29a-020b5785d665" />
-<img width="541" height="912" alt="mobile-dashboard" src="https://github.com/user-attachments/assets/1bfbc989-f26b-4131-a22d-c48a05e3d8bd" />
+<div style="display: flex; justify-content: center; gap: 10px;">
+  <img width="350" alt="desktop-register" src="https://github.com/user-attachments/assets/def4d116-efbb-4b4e-adc6-b20933161e48" />
+  <img width="350" alt="desktop-login" src="https://github.com/user-attachments/assets/7450be8a-3984-4a8c-b148-9afa45cb0006" />
+  <img width="350" alt="desktop-dashboard" src="https://github.com/user-attachments/assets/38ceaddf-a330-4195-bfd3-83fce8148bfc" />
+</div>
+<div style="display: flex; justify-content: center; gap: 10px;">
+  <img width="200" alt="mobile-register" src="https://github.com/user-attachments/assets/c52bc11b-5a9e-4ca3-a744-75138a69fa31" />
+  <img width="200" alt="mobile-login" src="https://github.com/user-attachments/assets/76c10185-1f14-43e3-a29a-020b5785d665" />
+  <img width="200" alt="mobile-dashboard" src="https://github.com/user-attachments/assets/1bfbc989-f26b-4131-a22d-c48a05e3d8bd" />
+</div>
+
+
 
 
 ## 📋 Table of Contents
