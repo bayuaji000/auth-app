@@ -10,6 +10,15 @@ A secure and modern authentication system built with Express.js and MySQL, featu
 ![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-5.x-646CFF?logo=vite)
 
+## Screenshot
+<img width="1852" height="878" alt="desktop-register" src="https://github.com/user-attachments/assets/def4d116-efbb-4b4e-adc6-b20933161e48" />
+<img width="1870" height="895" alt="desktop-login" src="https://github.com/user-attachments/assets/7450be8a-3984-4a8c-b148-9afa45cb0006" />
+<img width="1749" height="877" alt="desktop-dashboard" src="https://github.com/user-attachments/assets/38ceaddf-a330-4195-bfd3-83fce8148bfc" />
+<img width="539" height="905" alt="mobile-regster" src="https://github.com/user-attachments/assets/c52bc11b-5a9e-4ca3-a744-75138a69fa31" />
+<img width="543" height="894" alt="mobile-login" src="https://github.com/user-attachments/assets/76c10185-1f14-43e3-a29a-020b5785d665" />
+<img width="541" height="912" alt="mobile-dashboard" src="https://github.com/user-attachments/assets/1bfbc989-f26b-4131-a22d-c48a05e3d8bd" />
+
+
 ## 📋 Table of Contents
 - [Tech Stack](#-tech-stack)
 - [Architecture Overview](#-architecture-overview)
@@ -76,12 +85,57 @@ Before running this project, ensure you have:
 - Basic knowledge of terminal/command line
 
 ---
-
-## ⚙️ Installation
-
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/your-username/auth-app.git
 cd auth-app
+```
 
-## 🏗️ Architecture Overview
+
+### 2. Set up the backend
+```bash
+cd backend
+npm install
+```
+### 3. Set up the frontend
+```bash
+cd ../frontend
+npm install
+```
+---
+✨ Features
+### Security Features
+🔒 Password hashing with bcrypt (salt rounds: 10)
+🔒 HTTP-only, secure cookies for token storage
+🔒 CORS protection with origin validation
+🔒 Rate limiting to prevent brute force attacks
+🔒 Input validation and sanitization
+
+## User Experience
+🎨 Modern, responsive UI with dark/light mode support
+👁️ Password visibility toggle
+✅ Real-time form validation
+🔄 Loading states during API calls
+📱 Mobile-responsive design
+🛡️ Security Best Practices
+
+### Password Security
+Passwords are never stored in plain text
+bcrypt hashing with salt rounds = 10
+Minimum password length: 6 characters
+
+### Token Security
+JWT tokens stored in HTTP-only cookies
+Tokens include user ID and email claims
+Token expiration: 7 days
+Secure cookie flags enabled in production
+
+### Database Security
+Prepared statements prevent SQL injection
+Connection pooling for efficient resource usage
+Environment variables for sensitive credentials
+
+### API Security
+Rate limiting on authentication endpoints
+Input validation on all endpoints
+Proper error handling without exposing sensitive information
